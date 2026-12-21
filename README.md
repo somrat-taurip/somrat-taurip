@@ -5,7 +5,6 @@ I am Taurip Rahman Somrat
 Welcome to my GitHub profile! I'm passionate about building modern, responsive and user-friendly websites.
 
 - 🔭 Currently working on Frontend Development.
-- 🌱 Learning Python for Backend Development.
 - 💻 Interested in Full Stack Web Development.
 - 🎯 Goal: Become a Professional Full Stack Developer.
 - 📍 Based in Dhaka, Bangladesh.
@@ -24,8 +23,6 @@ Welcome to my GitHub profile! I'm passionate about building modern, responsive a
 
 **Backend Development**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Tools**
 
@@ -37,9 +34,6 @@ Welcome to my GitHub profile! I'm passionate about building modern, responsive a
 
 ### 📚 Currently Learning
 
-- Python Programming
-- Backend Development
-- Database Management (PostgreSQL)
 - Full Stack Development
 
 ---
