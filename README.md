@@ -1,6 +1,6 @@
 I am Taurip Rahman Somrat
 
-### Junior Frontend Developer | Aspiring Full Stack Developer
+### Frontend Developer | Aspiring Full Stack Developer
 
 Welcome to my GitHub profile! I'm passionate about building modern, responsive and user-friendly websites.
 
